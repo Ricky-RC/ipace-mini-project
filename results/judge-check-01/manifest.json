@@ -1,0 +1,48 @@
+{
+  "version": "pace-judge-check-1",
+  "rubric": "pace-rubric-1",
+  "mode": "live",
+  "status": "complete",
+  "config": {
+    "candidates": [
+      "gpt-6-luna",
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "judge": "gpt-6.1-terra",
+    "generation_tokens": 800,
+    "judge_tokens": 1200,
+    "timeout": 35,
+    "currency_to_cny": 7,
+    "region": "OpenAI API (standard)",
+    "rate_source": "https://developers.openai.com/api/docs/pricing",
+    "rate_date": "2026-12-16",
+    "rates": {
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached": 0.01,
+        "output": 0.5
+      },
+      "gpt-5.4-mini-2026-03-17": {
+        "input": 0.75,
+        "cached": 0.075,
+        "output": 4.5
+      },
+      "gpt-6.1-terra": {
+        "input": 1,
+        "cached": 0.05,
+        "output": 5
+      }
+    },
+    "reasoning_effort": "none",
+    "provider": "openai",
+    "base_url": "https://api.openai.com/v1"
+  },
+  "seed": 281615,
+  "data_hashes": {
+    "judge-check": "481b8676740e85c18ed42cfc696905ae80d91ec414c36bafc1008470b602f086"
+  },
+  "started_at": "2026-12-16T02:59:06.990621+00:00",
+  "budget_cny": 2.0,
+  "reserved_bound_cny": 1.184582,
+  "finished_at": "2026-12-16T03:00:54.517524+00:00"
+}

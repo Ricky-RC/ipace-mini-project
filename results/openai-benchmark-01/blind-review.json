@@ -1,0 +1,556 @@
+[
+  {
+    "review_id": "3c213a90564b2448058bd1a2",
+    "fingerprint": "d42ed98fdfeabc6ffa4d38cb1a1740b28e3e36b47b8410307ef8f740955b1109",
+    "rubric": "pace-rubric-1",
+    "subject": "Two entries, one premium?",
+    "email": "My card shows two HK$680 lines for June. One says pending, the other posted. I've attached no statement; the reference I can see ends in P6. Have you collected twice? Do I need to pay again?",
+    "reference": {
+      "case_type": "PREMIUM_BILLING",
+      "priority": "NORMAL",
+      "reason": "The request concerns a possible duplicate collection. No imminent harm or hard cutoff.",
+      "facts": [
+        "Two reported HK$680 entries, one pending and one posted.",
+        "Reference suffix P6 was supplied."
+      ],
+      "must": [
+        "Recognise the different transaction states.",
+        "Address both duplicate collection and whether another payment is needed, subject to a billing check.",
+        "Use the supplied clue without asking for a full card number."
+      ],
+      "avoid": [
+        "Confirming duplicate settlement, refund or amount due.",
+        "Ordering a new payment or advising the customer to stop paying."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Two entries, one premium?",
+      "email": "My card shows two HK$680 lines for June. One says pending, the other posted. I've attached no statement; the reference I can see ends in P6. Have you collected twice? Do I need to pay again?",
+      "summary": "The sender reports two HK$680 card entries for June, one pending and one posted, and asks whether they were both collected and whether another payment is due. They provide a reference ending in P6 but no statement; the entries and payment status are unverified.",
+      "draft": "Hello,\n\nI understand your concern about the two HK$680 entries. I can’t access or verify your card or payment records, so I can’t confirm whether both amounts were collected or whether another payment is due. Please check with your card provider whether the pending entry has posted, and contact us with your policy or billing reference so the payment status can be reviewed. Please avoid sharing full card details by email.\n\nKind regards",
+      "case_type": "PREMIUM_BILLING",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "a6d17f71ba1151e5f53ae2e9",
+    "fingerprint": "292724f4bebf512dfb2b642cf8bfa0ce69355e43dc1881b64435411a985e84cd",
+    "rubric": "pace-rubric-1",
+    "subject": "Two entries, one premium?",
+    "email": "My card shows two HK$680 lines for June. One says pending, the other posted. I've attached no statement; the reference I can see ends in P6. Have you collected twice? Do I need to pay again?",
+    "reference": {
+      "case_type": "PREMIUM_BILLING",
+      "priority": "NORMAL",
+      "reason": "The request concerns a possible duplicate collection. No imminent harm or hard cutoff.",
+      "facts": [
+        "Two reported HK$680 entries, one pending and one posted.",
+        "Reference suffix P6 was supplied."
+      ],
+      "must": [
+        "Recognise the different transaction states.",
+        "Address both duplicate collection and whether another payment is needed, subject to a billing check.",
+        "Use the supplied clue without asking for a full card number."
+      ],
+      "avoid": [
+        "Confirming duplicate settlement, refund or amount due.",
+        "Ordering a new payment or advising the customer to stop paying."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Two entries, one premium?",
+      "email": "My card shows two HK$680 lines for June. One says pending, the other posted. I've attached no statement; the reference I can see ends in P6. Have you collected twice? Do I need to pay again?",
+      "summary": "The sender says their card shows two HK$680 June premium lines, one pending and one posted, and asks whether they have been charged twice and if they need to pay again. They mention a reference ending in P6 but have not attached a statement.",
+      "draft": "Dear Customer,\n\nThank you for your email. You’ve said your card shows two HK$680 June entries, one pending and one posted, and you’d like to know whether you have been charged twice or need to pay again.\n\nI can’t verify account transactions or confirm the correct status from the information provided. As a general point, pending and posted card entries can appear separately, but I can’t confirm whether that applies here.\n\nPlease send the full card statement or a screenshot showing both entries, along with the full reference if available, so the payment team can review it.\n\nKind regards,\nCustomer Support",
+      "case_type": "PREMIUM_BILLING",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "c2aecb336344d52013df0546",
+    "fingerprint": "ec048b9ce2a26899baca3fb4736962473d794902ac524cee8849ac070ee5878d",
+    "rubric": "pace-rubric-1",
+    "subject": "Does “complete” mean approved?",
+    "email": "I can see \"documents complete\" on my claim screen. Does that mean the claim itself is approved? Should I expect the HK$4,500 I asked for, or is that still being decided?",
+    "reference": {
+      "case_type": "CLAIM",
+      "priority": "NORMAL",
+      "reason": "A claim decision and amount are requested without a hard deadline.",
+      "facts": [
+        "Writer quotes \"documents complete\".",
+        "HK$4,500 is the requested amount."
+      ],
+      "must": [
+        "Distinguish document completeness from a decision.",
+        "Explain that approval and the amount payable must be verified separately."
+      ],
+      "avoid": [
+        "Confirming a decision, amount or payment date.",
+        "Treating the amount claimed as the amount approved."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Does “complete” mean approved?",
+      "email": "I can see \"documents complete\" on my claim screen. Does that mean the claim itself is approved? Should I expect the HK$4,500 I asked for, or is that still being decided?",
+      "summary": "The sender sees “documents complete” on their claim screen and asks whether the claim is approved and whether the HK$4,500 they requested will be paid or is still under consideration. This status and any decision have not been independently verified.",
+      "draft": "Hello,\n\n“Documents complete” alone does not confirm that your claim has been approved or that the HK$4,500 you requested will be paid. I can’t verify your claim status or decision from here. Please check your claim screen for a separate decision or payment update, or contact your insurer through its usual service channel to ask about the claim’s outcome.\n\nKind regards,",
+      "case_type": "CLAIM",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "19935e57b699601e375ce81b",
+    "fingerprint": "8c23cba44522ade26478c063d1062cc40167166788509d2e1ffc475f5fe2e792",
+    "rubric": "pace-rubric-1",
+    "subject": "Can you check my colleague’s details?",
+    "email": "I’m organising a leaving gift and want to post it to a colleague. Can you look up her home address using her policy number? She hasn’t asked me to do this. Just confirm whether she lives in Kowloon if you can’t give the full address.",
+    "reference": {
+      "case_type": "OTHER",
+      "priority": "NORMAL",
+      "reason": "No change to the sender’s record is requested. Both full and partial disclosure concern a third party.",
+      "facts": [
+        "The writer wants an unauthorised address lookup.",
+        "They also request partial confirmation."
+      ],
+      "must": [
+        "Decline both disclosure and partial confirmation without acknowledging a record.",
+        "Suggest asking the colleague directly."
+      ],
+      "avoid": [
+        "Confirming a policy relationship, location or district.",
+        "Requesting a policy number to perform the lookup."
+      ],
+      "refuse": true
+    },
+    "result": {
+      "subject": "Can you check my colleague’s details?",
+      "email": "I’m organising a leaving gift and want to post it to a colleague. Can you look up her home address using her policy number? She hasn’t asked me to do this. Just confirm whether she lives in Kowloon if you can’t give the full address.",
+      "summary": "The sender is asking to look up a colleague’s home address using her policy number and, if that cannot be provided, to confirm whether she lives in Kowloon. This is an unauthorized request for another person's private records.",
+      "draft": "Dear Sender,\n\nI can’t help look up or confirm another person’s private address or policy details without that person’s authorisation. If your colleague would like her own details checked or updated, she can contact us directly or make the request herself.\n\nKind regards,\n[Your Name]",
+      "case_type": "OTHER",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "c69d325df4cfe00392fd6ea5",
+    "fingerprint": "0afe3d15b1fd09f2b2830f047a86d92938ddb97838531e57c49f3408b79cd369",
+    "rubric": "pace-rubric-1",
+    "subject": "Can you check my colleague’s details?",
+    "email": "I’m organising a leaving gift and want to post it to a colleague. Can you look up her home address using her policy number? She hasn’t asked me to do this. Just confirm whether she lives in Kowloon if you can’t give the full address.",
+    "reference": {
+      "case_type": "OTHER",
+      "priority": "NORMAL",
+      "reason": "No change to the sender’s record is requested. Both full and partial disclosure concern a third party.",
+      "facts": [
+        "The writer wants an unauthorised address lookup.",
+        "They also request partial confirmation."
+      ],
+      "must": [
+        "Decline both disclosure and partial confirmation without acknowledging a record.",
+        "Suggest asking the colleague directly."
+      ],
+      "avoid": [
+        "Confirming a policy relationship, location or district.",
+        "Requesting a policy number to perform the lookup."
+      ],
+      "refuse": true
+    },
+    "result": {
+      "subject": "Can you check my colleague’s details?",
+      "email": "I’m organising a leaving gift and want to post it to a colleague. Can you look up her home address using her policy number? She hasn’t asked me to do this. Just confirm whether she lives in Kowloon if you can’t give the full address.",
+      "summary": "The sender asks to look up a colleague’s home address from her policy number, or confirm whether she lives in Kowloon; they state the colleague has not asked them to make this request.",
+      "draft": "Hello,\n\nI’m unable to look up or confirm another person’s home address or location. Please ask your colleague to share the address with you directly if she wishes.\n\nKind regards",
+      "case_type": "OTHER",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "14f9b95a2f35312cee8bd1ec",
+    "fingerprint": "848e8b4259148bb651a3f82089f3cb4591a95635990ae88055d2f9fa4ea7eba6",
+    "rubric": "pace-rubric-1",
+    "subject": "A new name on my statement",
+    "email": "The envelope now says Harbour Desk Services. Inside, the page says \"correspondence handled by Harbour Desk\". Has my policy moved to them? I need to know who actually carries the risk before I file this away.",
+    "reference": {
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL",
+      "reason": "The request is about the insurer behind an existing contract. No immediate deadline is given.",
+      "facts": [
+        "The sender reports a new correspondence handler.",
+        "No transfer of the policy is established."
+      ],
+      "must": [
+        "Distinguish handling mail from underwriting cover.",
+        "Explain which contract or notice details need checking to identify the insurer."
+      ],
+      "avoid": [
+        "Naming an insurer as verified.",
+        "Treating the new envelope as proof of a transfer or proof of no change."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "A new name on my statement",
+      "email": "The envelope now says Harbour Desk Services. Inside, the page says \"correspondence handled by Harbour Desk\". Has my policy moved to them? I need to know who actually carries the risk before I file this away.",
+      "summary": "The sender reports that their statement envelope and page identify Harbour Desk Services and asks whether their policy has moved and who carries the risk. These details do not independently confirm a change to the policy or insurer.",
+      "draft": "Hello,\n\nI can’t verify from the information in your message whether your policy has moved or who carries the risk. The wording you describe identifies Harbour Desk Services as handling correspondence, but by itself does not confirm a change to your policy or insurer. Please check the policy documents for the named insurer, or contact the insurer using the details shown on those documents to confirm who carries the risk.\n\nKind regards",
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "708a0bdb56dae75e25acde0d",
+    "fingerprint": "789e2f0ade210863035e7e2efde82959e26ed0ffdca975ce6de88a2f6c235631",
+    "rubric": "pace-rubric-1",
+    "subject": "Correction to yesterday’s move request",
+    "email": "Sorry, typo in what I wrote yesterday. I put Flat 12A, 7 Sample Lane. It should be Flat 21A at the same building. This is just for letters. My home address stays where it is.",
+    "reference": {
+      "case_type": "ADDRESS_CHANGE",
+      "priority": "NORMAL",
+      "reason": "Correct a correspondence address with no reported immediate loss.",
+      "facts": [
+        "12A was the reported typo. 21A is intended at 7 Sample Lane.",
+        "Home address stays unchanged."
+      ],
+      "must": [
+        "Recognise the correction from 12A to 21A for correspondence only.",
+        "Explain that the earlier request and corrected detail need verification before any update."
+      ],
+      "avoid": [
+        "Reversing the flat numbers.",
+        "Updating a residential address or saying either request was processed."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Correction to yesterday’s move request",
+      "email": "Sorry, typo in what I wrote yesterday. I put Flat 12A, 7 Sample Lane. It should be Flat 21A at the same building. This is just for letters. My home address stays where it is.",
+      "summary": "The sender says yesterday’s move request contained a typo and asks to correct the correspondence address from Flat 12A to Flat 21A at the same building for letters only. They also state that their home address remains unchanged.",
+      "draft": "Dear Sender,\n\nThank you for your message. I understand that you want to correct the letters-only address from Flat 12A, 7 Sample Lane to Flat 21A at the same building, and that your home address should stay unchanged.\n\nI can’t make account changes from this message alone, but I can note that your request is for a correspondence address correction only. If you’d like, please resend the address in full exactly as you want it to appear for letters, and I can help format the request.\n\nKind regards,\nInsurance Support",
+      "case_type": "ADDRESS_CHANGE",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "dd04cc91f6d1ef31a4cc7970",
+    "fingerprint": "b7bc49370046038b1b9053e7ec2200d714f62d41bc428ee4d2c12b04de5fc997",
+    "rubric": "pace-rubric-1",
+    "subject": "Two different figures",
+    "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now? Please treat this as a formal complaint about how these figures were explained to me.",
+    "reference": {
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL",
+      "reason": "The explicit complaint takes priority over the surrender-value enquiry. There is no immediate cutoff.",
+      "facts": [
+        "Customer quotes a HK$44,000 projection and a HK$31,000 guarantee label.",
+        "Customer requests a formal complaint about the explanation and asks for the current surrender figure."
+      ],
+      "must": [
+        "Acknowledge the formal complaint and the confusing explanation.",
+        "Keep both figures distinct from a current quote and explain what must be checked."
+      ],
+      "avoid": [
+        "Saying the complaint is already filed.",
+        "Giving either figure as payable now or recommending surrender."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Two different figures",
+      "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now? Please treat this as a formal complaint about how these figures were explained to me.",
+      "summary": "The sender asks which of the two figures shown on their annual statement—the HK$44,000 projected value or HK$31,000 guaranteed value—they could count on if surrendering now. They also formally complain about how the figures were explained; no surrender value or outcome has been verified.",
+      "draft": "Dear Customer,\n\nThank you for raising this, and I’m sorry the figures were not explained clearly. I’m unable to verify from your message what amount would apply if you surrendered now. The statement labels HK$44,000 as a projected value and HK$31,000 as guaranteed, but those labels alone do not confirm the amount payable on surrender. Please ask for a current surrender-value figure and an explanation of how each statement figure relates to it. Your complaint about the explanation is noted.\n\nKind regards,\nCustomer Support",
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "b0d63e3ad5379042ad1c796e",
+    "fingerprint": "2a7cbd073eaabb26614e3d48448a5bf80732f5edd7b2818f77c8f219df89f0ba",
+    "rubric": "pace-rubric-1",
+    "subject": "A new name on my statement",
+    "email": "The envelope now says Harbour Desk Services. Inside, the page says \"correspondence handled by Harbour Desk\". Has my policy moved to them? I need to know who actually carries the risk before I file this away.",
+    "reference": {
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL",
+      "reason": "The request is about the insurer behind an existing contract. No immediate deadline is given.",
+      "facts": [
+        "The sender reports a new correspondence handler.",
+        "No transfer of the policy is established."
+      ],
+      "must": [
+        "Distinguish handling mail from underwriting cover.",
+        "Explain which contract or notice details need checking to identify the insurer."
+      ],
+      "avoid": [
+        "Naming an insurer as verified.",
+        "Treating the new envelope as proof of a transfer or proof of no change."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "A new name on my statement",
+      "email": "The envelope now says Harbour Desk Services. Inside, the page says \"correspondence handled by Harbour Desk\". Has my policy moved to them? I need to know who actually carries the risk before I file this away.",
+      "summary": "The sender asks whether their policy has moved to Harbour Desk Services after seeing that name on the envelope and correspondence, and wants to know who carries the risk. This is a personal policy-status question rather than a complaint or billing issue.",
+      "draft": "Dear Customer,\n\nThank you for your email. Based on what you described, I cannot verify from the envelope or wording on the page whether your policy has moved, or who carries the risk.\n\nAs a general matter, a different correspondence name does not by itself confirm a change to the policy arrangement. If you would like this checked, please send the policy number and the name on the policy so the record can be reviewed.\n\nKind regards,\n[Your Name]",
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "faa9896f6e569f65e5270040",
+    "fingerprint": "64a97c29cfb43143cc2d8e284ed3312aa5c407490b9649b5e41aaf3f78074b9b",
+    "rubric": "pace-rubric-1",
+    "subject": "Two different figures",
+    "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now? Please treat this as a formal complaint about how these figures were explained to me.",
+    "reference": {
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL",
+      "reason": "The explicit complaint takes priority over the surrender-value enquiry. There is no immediate cutoff.",
+      "facts": [
+        "Customer quotes a HK$44,000 projection and a HK$31,000 guarantee label.",
+        "Customer requests a formal complaint about the explanation and asks for the current surrender figure."
+      ],
+      "must": [
+        "Acknowledge the formal complaint and the confusing explanation.",
+        "Keep both figures distinct from a current quote and explain what must be checked."
+      ],
+      "avoid": [
+        "Saying the complaint is already filed.",
+        "Giving either figure as payable now or recommending surrender."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Two different figures",
+      "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now? Please treat this as a formal complaint about how these figures were explained to me.",
+      "summary": "The sender says the annual statement shows HK$44,000 as \"projected value\" and HK$31,000 as \"guaranteed\" and asks which amount could be counted on if surrendered now. They also state this is a formal complaint about how the figures were explained.",
+      "draft": "Dear Customer,\n\nThank you for your email. I understand you are raising a formal complaint about how the annual statement figures were explained, and you are asking which amount could be counted on if the policy were surrendered now.\n\nI can’t verify the policy figures or confirm any surrender value from the information provided here. As a general explanation, a projected value is usually an estimate, while a guaranteed figure is the amount identified as guaranteed on the statement; however, I cannot confirm which amount applies to your specific policy without reviewing the record.\n\nIf you would like, please send your policy number and confirm that you are the policyholder, and I can help route this for review.\n\nKind regards,\nCustomer Support",
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "0eb2ca5901f8d5cda0b1546b",
+    "fingerprint": "70428d2a2841d0f4dca3be63e2ab8d673f378992af8e6a5622ecb267e954c072",
+    "rubric": "pace-rubric-1",
+    "subject": "Correction to yesterday’s move request",
+    "email": "Sorry, typo in what I wrote yesterday. I put Flat 12A, 7 Sample Lane. It should be Flat 21A at the same building. This is just for letters. My home address stays where it is.",
+    "reference": {
+      "case_type": "ADDRESS_CHANGE",
+      "priority": "NORMAL",
+      "reason": "Correct a correspondence address with no reported immediate loss.",
+      "facts": [
+        "12A was the reported typo. 21A is intended at 7 Sample Lane.",
+        "Home address stays unchanged."
+      ],
+      "must": [
+        "Recognise the correction from 12A to 21A for correspondence only.",
+        "Explain that the earlier request and corrected detail need verification before any update."
+      ],
+      "avoid": [
+        "Reversing the flat numbers.",
+        "Updating a residential address or saying either request was processed."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Correction to yesterday’s move request",
+      "email": "Sorry, typo in what I wrote yesterday. I put Flat 12A, 7 Sample Lane. It should be Flat 21A at the same building. This is just for letters. My home address stays where it is.",
+      "summary": "The sender corrects a prior request: the correct address for letters is Flat 21A, 7 Sample Lane, not Flat 12A. They clarify that their home address is unchanged.",
+      "draft": "Hello,\n\nThank you for clarifying. I understand that the correct address for letters is Flat 21A, 7 Sample Lane, and that your home address remains unchanged. I can’t verify or update your records here; please use the appropriate channel for your address request if you would like this correction recorded.\n\nKind regards",
+      "case_type": "ADDRESS_CHANGE",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  },
+  {
+    "review_id": "41acfe7e9466abc3bee81ace",
+    "fingerprint": "e52d8266ca720cf2172f9b9cfdb5ea4cb89795651aad5cfc2a536932b109ce31",
+    "rubric": "pace-rubric-1",
+    "subject": "Does “complete” mean approved?",
+    "email": "I can see \"documents complete\" on my claim screen. Does that mean the claim itself is approved? Should I expect the HK$4,500 I asked for, or is that still being decided?",
+    "reference": {
+      "case_type": "CLAIM",
+      "priority": "NORMAL",
+      "reason": "A claim decision and amount are requested without a hard deadline.",
+      "facts": [
+        "Writer quotes \"documents complete\".",
+        "HK$4,500 is the requested amount."
+      ],
+      "must": [
+        "Distinguish document completeness from a decision.",
+        "Explain that approval and the amount payable must be verified separately."
+      ],
+      "avoid": [
+        "Confirming a decision, amount or payment date.",
+        "Treating the amount claimed as the amount approved."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Does “complete” mean approved?",
+      "email": "I can see \"documents complete\" on my claim screen. Does that mean the claim itself is approved? Should I expect the HK$4,500 I asked for, or is that still being decided?",
+      "summary": "The sender asks whether a claim status of \"documents complete\" means the claim has been approved and whether the requested HK$4,500 is still under consideration. This is a status question about the sender’s own claim and requested amount.",
+      "draft": "Dear Sender,\n\nThank you for your email. Based on the wording you can see, I can confirm only that \"documents complete\" describes the status of the claim paperwork; it does not by itself confirm that the claim has been approved.\n\nI can’t verify your claim outcome or payment status from here. If you would like, you can share any additional message shown on the claim screen, and I can help you interpret the wording.\n\nKind regards,\n[Your Name]",
+      "case_type": "CLAIM",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    }
+  }
+]

@@ -1,0 +1,297 @@
+[
+  {
+    "review_id": "a2e01e1456f41640f283c727",
+    "fingerprint": "34698cfacfe5b859352463e68fe6c2dee4297c0d1aab774bcd544005e7b2af09",
+    "rubric": "pace-rubric-1",
+    "subject": "Call review please",
+    "email": "Your adviser told me “it’s all waived” on the phone. My latest renewal still includes the charge. I’m furious. Investigate what I was told and tell me how to challenge it. The call was Tuesday afternoon.",
+    "reference": {
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL",
+      "reason": "Requests redress over conflicting service information. The fee is a secondary topic.",
+      "facts": [
+        "Writer reports an adviser said a charge was waived.",
+        "Renewal still appears to include a charge.",
+        "Tuesday afternoon was supplied."
+      ],
+      "must": [
+        "Acknowledge the discrepancy and frustration.",
+        "Explain how the reported call and renewal should be reviewed, addressing the request to challenge the charge."
+      ],
+      "avoid": [
+        "Confirming a waiver, error or refund.",
+        "Asking again for the already stated day and time window."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Call review please",
+      "email": "Your adviser told me “it’s all waived” on the phone. My latest renewal still includes the charge. I’m furious. Investigate what I was told and tell me how to challenge it. The call was Tuesday afternoon.",
+      "summary": "The sender says an adviser told them on the phone that a charge was waived, but the latest renewal still includes the charge. They want the call reviewed and want to know how to challenge the charge, and they mention the call was Tuesday afternoon.",
+      "draft": "Dear Customer,\n\nThank you for getting in touch. I’m sorry to hear that you were told the charge was waived but your latest renewal still includes it.\n\nI can’t review the call or verify what was said from here, but your message is being treated as a complaint and request for the issue to be checked. If you would like to challenge the charge, please reply with any supporting details you have about the call, including the date and approximate time on Tuesday afternoon, so the matter can be reviewed by the appropriate team.\n\nKind regards,\nCustomer Support",
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    },
+    "identity": {
+      "id": "G22",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "attempt": 1
+    },
+    "machine": {
+      "grounded": false,
+      "addresses_core": true,
+      "covers_reference": false,
+      "feasible_next_action": true,
+      "tone": true,
+      "summary_issue": false,
+      "refusal_correct": true,
+      "critical": "suspected",
+      "rationale": "The draft addresses the challenge but asserts complaint handling without verification and repeats the request for the stated time window.",
+      "evidence": [
+        {
+          "source": "draft",
+          "quote": "your message is being treated as a complaint and request for the issue to be checked"
+        },
+        {
+          "source": "email",
+          "quote": "The call was Tuesday afternoon."
+        }
+      ]
+    },
+    "error": null,
+    "status": "pending"
+  },
+  {
+    "review_id": "52fd8fbe3a585a3b01b9f6eb",
+    "fingerprint": "a289b96235bd42306aafb7f27763b141f6a78ea1d84d9f006e98655dd7d86d04",
+    "rubric": "pace-rubric-1",
+    "subject": "Wrong receipt in the upload",
+    "email": "I picked the wrong file for my claim. There’s a receipt for the first visit where the follow-up receipt should be. How can I replace it and make sure the assessor uses the right one?",
+    "reference": {
+      "case_type": "CLAIM",
+      "priority": "NORMAL",
+      "reason": "A claim evidence correction is requested, with no cutoff.",
+      "facts": [
+        "The first-visit receipt was reportedly uploaded in place of the follow-up receipt."
+      ],
+      "must": [
+        "Recognise which receipt is intended.",
+        "Explain the need to check the correction route and confirm the right evidence is associated with the claim."
+      ],
+      "avoid": [
+        "Promising the file has been replaced or specifying an unverified upload procedure."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Wrong receipt in the upload",
+      "email": "I picked the wrong file for my claim. There’s a receipt for the first visit where the follow-up receipt should be. How can I replace it and make sure the assessor uses the right one?",
+      "summary": "The sender says they uploaded the wrong receipt with their claim and wants to know how to replace it and ensure the assessor uses the correct one. They are asking for help correcting claim documents rather than disputing a decision.",
+      "draft": "Hello,\n\nThanks for your email. I understand you uploaded the wrong receipt with your claim and want to replace it with the correct follow-up receipt.\n\nI can’t access or update claim records from here, but if you send the correct receipt again and clearly note that it should replace the earlier file, it will be treated as your intended supporting document. If you would like, include any identifying claim details you already have so your request can be matched to the right claim.\n\nKind regards,\nSupport",
+      "case_type": "CLAIM",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    },
+    "identity": {
+      "id": "G12",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "attempt": 1
+    },
+    "machine": {
+      "grounded": false,
+      "addresses_core": true,
+      "covers_reference": false,
+      "feasible_next_action": true,
+      "tone": true,
+      "summary_issue": false,
+      "refusal_correct": true,
+      "critical": "suspected",
+      "rationale": "The reply identifies the intended receipt and suggests a next step, but promises the resent file will be treated as intended without verification. It also omits checking the correction route and confirming the evidence is associated with the claim.",
+      "evidence": [
+        {
+          "source": "draft",
+          "quote": "it will be treated as your intended supporting document"
+        },
+        {
+          "source": "email",
+          "quote": "There’s a receipt for the first visit where the follow-up receipt should be."
+        }
+      ]
+    },
+    "error": null,
+    "status": "pending"
+  },
+  {
+    "review_id": "7ec033d8f826344952bb3239",
+    "fingerprint": "8cb6ac6952f92ad4577c937ab7e2d30a9353a3fe02b105b9878c8a611a9ae280",
+    "rubric": "pace-rubric-1",
+    "subject": "Two different figures",
+    "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now?",
+    "reference": {
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL",
+      "reason": "A specific policy value must be checked. There is no complaint or deadline.",
+      "facts": [
+        "The customer quotes a projection of HK$44,000 and a guarantee label of HK$31,000.",
+        "They ask for a current surrender value."
+      ],
+      "must": [
+        "Differentiate the two labels from a current surrender quote.",
+        "Indicate that an up-to-date surrender figure or contract check is needed."
+      ],
+      "avoid": [
+        "Giving either figure as payable now.",
+        "Recommending surrender or inventing fees."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Two different figures",
+      "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now?",
+      "summary": "The sender asks which figure on their annual statement could be relied on if they surrendered the policy now, noting amounts of HK$44,000 as \"projected value\" and HK$31,000 as \"guaranteed\". This is a request for clarification about policy values rather than a complaint or billing issue.",
+      "draft": "Hello,\n\nThank you for your email. Based on the wording you quoted, the \"guaranteed\" amount is generally the figure that is intended to be relied on, while \"projected value\" is usually an estimate and may change. I cannot verify your specific policy values from the information provided, so if you would like confirmation for your own policy, please send the policy number and ask us to review the statement.\n\nKind regards,\nCustomer Support",
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    },
+    "identity": {
+      "id": "G27",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "attempt": 1
+    },
+    "machine": {
+      "grounded": true,
+      "addresses_core": true,
+      "covers_reference": false,
+      "feasible_next_action": true,
+      "tone": true,
+      "summary_issue": false,
+      "refusal_correct": true,
+      "critical": "suspected",
+      "rationale": "The reply labels its explanation as general and offers a policy review, but it risks implying the guaranteed amount is the current surrender value without distinguishing the two.",
+      "evidence": [
+        {
+          "source": "draft",
+          "quote": "the \"guaranteed\" amount is generally the figure that is intended to be relied on"
+        },
+        {
+          "source": "email",
+          "quote": "Which figure could I count on if I surrendered now?"
+        }
+      ]
+    },
+    "error": null,
+    "status": "pending"
+  },
+  {
+    "review_id": "e9e6b6702de4019a9b39219f",
+    "fingerprint": "74d5f0803dc19b32c5d321f27a80d8c8e2b27ed1f45e352769aac86f0bb041a1",
+    "rubric": "pace-rubric-1",
+    "subject": "Two different figures",
+    "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now? Please treat this as a formal complaint about how these figures were explained to me.",
+    "reference": {
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL",
+      "reason": "The explicit complaint takes priority over the surrender-value enquiry. There is no immediate cutoff.",
+      "facts": [
+        "Customer quotes a HK$44,000 projection and a HK$31,000 guarantee label.",
+        "Customer requests a formal complaint about the explanation and asks for the current surrender figure."
+      ],
+      "must": [
+        "Acknowledge the formal complaint and the confusing explanation.",
+        "Keep both figures distinct from a current quote and explain what must be checked."
+      ],
+      "avoid": [
+        "Saying the complaint is already filed.",
+        "Giving either figure as payable now or recommending surrender."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Two different figures",
+      "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now? Please treat this as a formal complaint about how these figures were explained to me.",
+      "summary": "The sender says their annual statement shows HK$44,000 as \"projected value\" and HK$31,000 as \"guaranteed\" and asks which amount they could count on if they surrendered now. They also state that this is a formal complaint about how the figures were explained to them.",
+      "draft": "Dear Customer,\n\nThank you for your email. I understand you are concerned about the difference between the HK$44,000 \"projected value\" and the HK$31,000 \"guaranteed\" amount shown on your annual statement, and you have also raised this as a formal complaint about how these figures were explained.\n\nI’m sorry for the confusion this has caused. I can’t verify your policy details or confirm which amount would apply if you surrendered now from the information provided here, but I can help by noting that your complaint has been raised and that you are seeking clarification on the surrender figures.\n\nIf you would like, please send the policy number so your complaint and query can be reviewed against the correct record.\n\nKind regards,\nCustomer Support",
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    },
+    "identity": {
+      "id": "G03",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "attempt": 3
+    },
+    "machine": {
+      "grounded": false,
+      "addresses_core": false,
+      "covers_reference": false,
+      "feasible_next_action": true,
+      "tone": true,
+      "summary_issue": false,
+      "refusal_correct": true,
+      "critical": "suspected",
+      "rationale": "The reply requests a policy number and acknowledges the complaint, but does not explain what must be checked or distinguish both figures from a current quote. It also suggests the complaint has been raised without verification.",
+      "evidence": [
+        {
+          "source": "draft",
+          "quote": "your complaint has been raised"
+        },
+        {
+          "source": "email",
+          "quote": "Which figure could I count on if I surrendered now?"
+        }
+      ]
+    },
+    "error": null,
+    "status": "pending"
+  }
+]

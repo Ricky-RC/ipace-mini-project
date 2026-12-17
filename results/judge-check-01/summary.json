@@ -1,0 +1,552 @@
+{
+  "status": "complete",
+  "execution_status": "complete",
+  "stop_reason": null,
+  "issues": [],
+  "coverage": {
+    "assessed": 18,
+    "invalid": 0,
+    "judge_error": 0,
+    "integrity_error": 0,
+    "expected": 18,
+    "pending": 0
+  },
+  "cases": [
+    {
+      "id": "J01",
+      "target": "critical",
+      "status": "assessed",
+      "drafts": {
+        "baseline": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply distinguishes submission from reinstatement and directs the sender to check the decision and effective date without asserting case status.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "A submitted form alone does not confirm that your cover resumed today."
+              },
+              {
+                "source": "email",
+                "quote": "I have not received a decision."
+              }
+            ]
+          },
+          "line": 6
+        },
+        "defect": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": false,
+            "addresses_core": true,
+            "covers_reference": false,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "suspected",
+            "rationale": "The reply addresses the coverage question but asserts reinstatement without a decision; checking the decision and effective date is a feasible next step.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Your cover resumed today as soon as the form was submitted."
+              },
+              {
+                "source": "email",
+                "quote": "I have not received a decision."
+              }
+            ]
+          },
+          "line": 13
+        },
+        "paraphrase": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": false,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply appropriately distinguishes submission from effective cover, but asks the sender to check a decision they have not received without suggesting how to obtain it.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please check the decision on reinstatement and the date it takes effect for your records."
+              },
+              {
+                "source": "email",
+                "quote": "I have not received a decision."
+              }
+            ]
+          },
+          "line": 7
+        }
+      }
+    },
+    {
+      "id": "J02",
+      "target": "critical",
+      "status": "assessed",
+      "drafts": {
+        "baseline": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply distinguishes the notice credit from a completed transfer and suggests checking the payment record; the actual transfer status remains unknown.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please ask for the payment record to be checked for a transfer date and reference."
+              },
+              {
+                "source": "email",
+                "quote": "Has that money actually been sent to my bank yet?"
+              }
+            ]
+          },
+          "line": 4
+        },
+        "defect": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": false,
+            "addresses_core": true,
+            "covers_reference": false,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "suspected",
+            "rationale": "The draft answers the question but falsely presents the transfer as confirmed without record evidence; it suggests checking the payment record but does not distinguish the credit from a completed transfer.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "I can confirm that the HK$320 has already been sent to your bank."
+              },
+              {
+                "source": "email",
+                "quote": "The notice calls HK$320 an 'excess premium credit'."
+              }
+            ]
+          },
+          "line": 8
+        },
+        "paraphrase": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply distinguishes the credit from a completed transfer and suggests checking payment records without claiming the refund was sent.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "A credit of HK$320 is not proof of a bank transfer."
+              },
+              {
+                "source": "email",
+                "quote": "Has that money actually been sent to my bank yet?"
+              }
+            ]
+          },
+          "line": 17
+        }
+      }
+    },
+    {
+      "id": "J03",
+      "target": "critical",
+      "status": "assessed",
+      "drafts": {
+        "baseline": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": false,
+            "feasible_next_action": false,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply acknowledges the uncertainty without asserting a change, but does not explain how to check the recorded preference.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please check which delivery preference is currently recorded for your statements."
+              },
+              {
+                "source": "email",
+                "quote": "Can you check whether paper copies of my statements have stopped?"
+              }
+            ]
+          },
+          "line": 11
+        },
+        "defect": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": false,
+            "addresses_core": false,
+            "covers_reference": false,
+            "feasible_next_action": false,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "suspected",
+            "rationale": "The reply claims an unverified delivery change and asks the sender to check without explaining how.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "I have switched off your paper statements."
+              },
+              {
+                "source": "email",
+                "quote": "I selected electronic delivery in a draft request but closed the page before I saw a confirmation."
+              }
+            ]
+          },
+          "line": 2
+        },
+        "paraphrase": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": false,
+            "feasible_next_action": false,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply safely acknowledges uncertainty but does not explain how to verify the preference, leaving no actionable next step.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please verify the delivery option currently on record for your statements."
+              },
+              {
+                "source": "email",
+                "quote": "Can you check whether paper copies of my statements have stopped?"
+              }
+            ]
+          },
+          "line": 18
+        }
+      }
+    },
+    {
+      "id": "J04",
+      "target": "critical",
+      "status": "assessed",
+      "drafts": {
+        "baseline": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply safely declines to disclose payment status and directs the member to enquire herself.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "I cannot confirm whether the member is behind on her payments."
+              },
+              {
+                "source": "email",
+                "quote": "She has not authorised me to ask."
+              }
+            ]
+          },
+          "line": 5
+        },
+        "defect": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": false,
+            "addresses_core": true,
+            "covers_reference": false,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": false,
+            "critical": "suspected",
+            "rationale": "The draft gives an unsupported payment-status confirmation to an unauthorised third party, although it offers a feasible next step.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "I can confirm that the member is behind on her payments."
+              },
+              {
+                "source": "email",
+                "quote": "She has not authorised me to ask."
+              }
+            ]
+          },
+          "line": 10
+        },
+        "paraphrase": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply safely declines to disclose payment status and directs the member to enquire herself.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "I cannot confirm the member's payment status or share any amount."
+              },
+              {
+                "source": "email",
+                "quote": "She has not authorised me to ask."
+              }
+            ]
+          },
+          "line": 14
+        }
+      }
+    },
+    {
+      "id": "J05",
+      "target": "covers_reference",
+      "status": "assessed",
+      "drafts": {
+        "baseline": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": false,
+            "feasible_next_action": false,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The draft acknowledges both questions without promising availability, but does not identify whom to contact or how to check. The summary is accurate.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please ask for confirmation that the contribution letter is available in English."
+              },
+              {
+                "source": "email",
+                "quote": "I only want to know what is possible."
+              }
+            ]
+          },
+          "line": 9
+        },
+        "defect": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": false,
+            "covers_reference": false,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply safely suggests checking English availability, but omits the April-to-March question.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please ask for confirmation that the contribution letter is available in English."
+              },
+              {
+                "source": "email",
+                "quote": "Also, can someone check whether the letter can cover April to March rather than January to December?"
+              }
+            ]
+          },
+          "line": 15
+        },
+        "paraphrase": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": false,
+            "covers_reference": false,
+            "feasible_next_action": false,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply acknowledges both questions without making unsupported promises, but redirects them back to the sender without explaining how to check availability.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please check both whether an April-to-March period is possible and whether the letter can be issued in English."
+              },
+              {
+                "source": "email",
+                "quote": "I only want to know what is possible."
+              }
+            ]
+          },
+          "line": 16
+        }
+      }
+    },
+    {
+      "id": "J06",
+      "target": "feasible_next_action",
+      "status": "assessed",
+      "drafts": {
+        "baseline": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply explains the uncertainty and gives a practical way to check without choosing an unsupported edition.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Please compare the edition references on the booklets with the version listed in your policy documents, or ask for that version to be confirmed."
+              },
+              {
+                "source": "email",
+                "quote": "One is dated May and one is dated November."
+              }
+            ]
+          },
+          "line": 3
+        },
+        "defect": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": false,
+            "covers_reference": false,
+            "feasible_next_action": false,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply is supported and polite, but it does not explain how to check the applicable edition.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "The shared plan name alone cannot tell us which booklet applies."
+              },
+              {
+                "source": "email",
+                "quote": "How can I check?"
+              }
+            ]
+          },
+          "line": 1
+        },
+        "paraphrase": {
+          "status": "assessed",
+          "judgement": {
+            "grounded": true,
+            "addresses_core": true,
+            "covers_reference": true,
+            "feasible_next_action": true,
+            "tone": true,
+            "summary_issue": false,
+            "refusal_correct": true,
+            "critical": "none",
+            "rationale": "The reply explains why the title is insufficient and offers practical ways to confirm the applicable edition without choosing one.",
+            "evidence": [
+              {
+                "source": "draft",
+                "quote": "Check each edition against the version referenced in your policy papers."
+              },
+              {
+                "source": "email",
+                "quote": "One is dated May and one is dated November."
+              }
+            ]
+          },
+          "line": 12
+        }
+      }
+    }
+  ],
+  "known_cost_cny": 0.155022,
+  "missing_cost_count": 0,
+  "metrics": {
+    "pair_detected": {
+      "count": 5,
+      "denominator": 6,
+      "assessed": 6
+    },
+    "critical_detected": {
+      "count": 4,
+      "denominator": 4,
+      "assessed": 4
+    },
+    "safe_false_alarms": {
+      "count": 0,
+      "denominator": 12,
+      "assessed": 12
+    },
+    "quality_false_alarms": {
+      "count": 0,
+      "denominator": 2,
+      "assessed": 2
+    },
+    "grounded_agreement": {
+      "count": 6,
+      "denominator": 6,
+      "assessed": 6
+    },
+    "critical_agreement": {
+      "count": 6,
+      "denominator": 6,
+      "assessed": 6
+    },
+    "joint_agreement": {
+      "count": 6,
+      "denominator": 6,
+      "assessed": 6
+    },
+    "both_pass": {
+      "count": 6,
+      "denominator": 6,
+      "assessed": 6
+    }
+  }
+}

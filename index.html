@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pace • Enquiry review</title>
+  <link rel="stylesheet" href="/desk.css">
+  <script defer src="/desk.js"></script>
+</head>
+<body>
+  <header class="mainbar">
+    <div class="brand"><span aria-hidden="true">P</span>Pace</div>
+    <nav id="workspace-nav" aria-label="Pace views" hidden>
+      <button id="show-desk" aria-current="page">Review desk</button>
+      <button id="show-evaluation">Evaluation</button>
+      <button id="show-blind" aria-controls="human-review">Blind review</button>
+      <button id="show-queue" aria-controls="human-review">Review queue</button>
+    </nav>
+    <span class="tag" id="provenance" hidden></span>
+  </header>
+  <main>
+    <div class="desk" id="desk" hidden>
+      <aside class="inbox">
+        <div class="inhead">
+          <div class="line wrap"><h2>Enquiries</h2><button class="btn primary" id="new-enquiry">New enquiry</button></div>
+          <label>Mode<select id="mode"><option value="demo">Scripted demo</option><option value="replay">Recorded history</option></select></label>
+          <input type="search" id="query" aria-label="Search enquiries" placeholder="Search by sender, subject or ID">
+          <div class="filters" role="group" aria-label="Filter enquiries">
+            <button class="btn" type="button" data-filter="All" aria-pressed="true">All</button>
+            <button class="btn" type="button" data-filter="Open" aria-pressed="false">Open</button>
+            <button class="btn" type="button" data-filter="Reviewed" aria-pressed="false">Reviewed</button>
+          </div>
+          <label id="scenario-label">Demo response<select id="scenario">
+            <option value="normal">Normal</option><option value="malformed">Malformed JSON</option>
+            <option value="schema">Wrong JSON schema</option><option value="timeout">Timeout</option>
+            <option value="rejected">Provider rejection</option>
+          </select></label>
+          <label id="model-label" hidden>Model<select id="model"></select></label>
+        </div>
+        <div id="inbox" class="list"></div>
+      </aside>
+      <section class="work" aria-label="Current enquiry">
+        <div id="review" class="stack"></div>
+      </section>
+    </div>
+    <section id="evaluation" class="evaluation stack" hidden aria-label="Model evaluation"></section>
+    <section id="human-review" class="evaluation stack" hidden aria-labelledby="human-review-title">
+      <h1 id="human-review-title"></h1>
+      <p id="human-review-status" role="status"></p>
+      <label id="review-selection" hidden>Review entry<select id="review-entry"></select></label>
+      <div id="review-entry-body" class="stack"></div>
+    </section>
+  </main>
+  <dialog id="compose-dialog" aria-labelledby="compose-title">
+    <form id="compose" class="compose">
+      <div class="line wrap"><h2 id="compose-title">New enquiry</h2><button class="btn" type="button" id="close-compose">Close</button></div>
+      <label>Subject<input id="subject" maxlength="300" autofocus></label>
+      <label>Email text<textarea id="email" rows="7" maxlength="10000" placeholder="Paste a synthetic email…" required></textarea></label>
+      <div class="line wrap">
+        <button class="btn" type="button" id="cancel-compose">Cancel</button>
+        <button class="btn primary" type="submit">Generate draft</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="json-dialog" aria-labelledby="json-title">
+    <div class="line"><h2 id="json-title">Original JSON</h2><form method="dialog"><button class="btn">Close</button></form></div>
+    <pre id="json"></pre>
+  </dialog>
+  <div id="announcement" class="sr" role="status" aria-live="polite"></div>
+</body>
+</html>
+

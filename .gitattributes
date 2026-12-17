@@ -1,0 +1,3 @@
+# Benchmark hashes cover exact bytes, including line endings.
+data/*.jsonl -text
+results/**/*.jsonl -text

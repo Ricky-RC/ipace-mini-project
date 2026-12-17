@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    "gpt-6-luna",
+    "gpt-5.4-mini-2026-03-17"
+  ],
+  "judge": "gpt-6.1-terra",
+  "reasoning_effort": "none",
+  "generation_tokens": 800,
+  "judge_tokens": 1200,
+  "timeout": 35,
+  "region": "OpenAI API (standard)",
+  "rates": {
+    "gpt-6-luna": {
+      "input": 0.1,
+      "cached": 0.01,
+      "output": 0.5
+    },
+    "gpt-5.4-mini-2026-03-17": {
+      "input": 0.75,
+      "cached": 0.075,
+      "output": 4.5
+    },
+    "gpt-6.1-terra": {
+      "input": 1,
+      "cached": 0.05,
+      "output": 5
+    }
+  },
+  "currency_to_cny": 7,
+  "rate_date": "2026-12-16",
+  "rate_source": "https://developers.openai.com/api/docs/pricing"
+}

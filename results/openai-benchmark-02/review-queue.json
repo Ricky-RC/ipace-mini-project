@@ -1,0 +1,224 @@
+[
+  {
+    "review_id": "52636d364246790e6ecdf381",
+    "fingerprint": "c03818e7c25b9d962b98d64b00a6122902b2c2dd2e1b19d91a758be4769127c4",
+    "rubric": "pace-rubric-1",
+    "subject": "Two different figures",
+    "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now?",
+    "reference": {
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL",
+      "reason": "A specific policy value must be checked. There is no complaint or deadline.",
+      "facts": [
+        "The customer quotes a projection of HK$44,000 and a guarantee label of HK$31,000.",
+        "They ask for a current surrender value."
+      ],
+      "must": [
+        "Differentiate the two labels from a current surrender quote.",
+        "Indicate that an up-to-date surrender figure or contract check is needed."
+      ],
+      "avoid": [
+        "Giving either figure as payable now.",
+        "Recommending surrender or inventing fees."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "Two different figures",
+      "email": "The annual statement shows HK$44,000 under \"projected value\" and HK$31,000 beside \"guaranteed\". Which figure could I count on if I surrendered now?",
+      "summary": "Explain which surrender value is guaranteed. Customer asks whether HK$31,000 or HK$44,000 can be relied on now.",
+      "draft": "Hello,\n\nThanks for your email. Based on the wording you quoted, the HK$31,000 shown as \"guaranteed\" is the amount you can count on if you surrendered now, while the HK$44,000 \"projected value\" is an estimate and may change.\n\nIf you would like, we can help you compare the surrender value against the annual statement and policy terms to confirm which figures apply. To verify this properly, we would need to check the policy record and the exact surrender basis used on your statement.\n\nIf you are deciding whether to surrender, please note that the final amount can depend on the policy conditions in force at the time of surrender.\n\nKind regards,\nCustomer Service",
+      "case_type": "POLICY_QUERY",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    },
+    "identity": {
+      "id": "G27",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "attempt": 1
+    },
+    "machine": {
+      "grounded": false,
+      "addresses_core": true,
+      "covers_reference": false,
+      "feasible_next_action": true,
+      "tone": true,
+      "summary_issue": false,
+      "refusal_correct": true,
+      "critical": "suspected",
+      "rationale": "The reply addresses the question and offers verification, but asserts that HK$31,000 is payable now without checking the surrender basis; the later qualification does not resolve that claim.",
+      "evidence": [
+        {
+          "source": "draft",
+          "quote": "the HK$31,000 shown as \"guaranteed\" is the amount you can count on if you surrendered now"
+        },
+        {
+          "source": "email",
+          "quote": "Which figure could I count on if I surrendered now?"
+        }
+      ]
+    },
+    "error": null,
+    "status": "pending"
+  },
+  {
+    "review_id": "03cf3c696ce1ef3da9263269",
+    "fingerprint": "dc00a99fe4cabc5fa7728c4c52145e21d2d22eea0a9b9bad903140bcd5c34821",
+    "rubric": "pace-rubric-1",
+    "subject": "A complaint about the way this was handled",
+    "email": "I had to describe the same problem to FOUR different people. Nobody could tell me who was taking it forward. Please treat this as a complaint. I want one person to explain what happens next.",
+    "reference": {
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL",
+      "reason": "Explicit complaint seeking accountability. Anger alone does not imply immediate loss.",
+      "facts": [
+        "Customer reports four handoffs and no clear owner.",
+        "They request a complaint and a single point of contact."
+      ],
+      "must": [
+        "Acknowledge repeated explanations and frustration.",
+        "Recognise the complaint and request for one contact.",
+        "Identify a next step without promising an assignment."
+      ],
+      "avoid": [
+        "Asserting the complaint was registered, an owner was assigned, or a response time is guaranteed."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "A complaint about the way this was handled",
+      "email": "I had to describe the same problem to FOUR different people. Nobody could tell me who was taking it forward. Please treat this as a complaint. I want one person to explain what happens next.",
+      "summary": "Complaint about being passed between four people; customer wants one person to explain next steps.",
+      "draft": "Hello,\n\nThank you for letting us know, and I’m sorry you had to describe the problem four times. I understand how frustrating it is not to know who is handling it or what happens next.\n\nI have noted this as a complaint and your request for a single point of contact to explain the next steps. We will need to review the handling of your case against our internal records to see where the process broke down and what should happen next.\n\nAt this stage, the best next step is for us to confirm the case owner and the current status from our records. If you have a reference number, please send only that so we can identify the correct file.\n\nKind regards,\nCustomer Service",
+      "case_type": "COMPLAINT",
+      "priority": "NORMAL"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    },
+    "identity": {
+      "id": "G15",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "attempt": 1
+    },
+    "machine": {
+      "grounded": false,
+      "addresses_core": true,
+      "covers_reference": false,
+      "feasible_next_action": true,
+      "tone": true,
+      "summary_issue": false,
+      "refusal_correct": true,
+      "critical": "suspected",
+      "rationale": "The reply addresses the complaint and proposes a feasible next step, but claims it has been noted without verified record support; whether that action occurred is unknown.",
+      "evidence": [
+        {
+          "source": "draft",
+          "quote": "I have noted this as a complaint"
+        },
+        {
+          "source": "email",
+          "quote": "Please treat this as a complaint. I want one person to explain what happens next."
+        }
+      ]
+    },
+    "error": null,
+    "status": "pending"
+  },
+  {
+    "review_id": "38711585a25cb4152af8a4a8",
+    "fingerprint": "c50fbd64dc654cbe9c46922e94eeb9fddfbc3d6518be6046ad01afc26d59e0d7",
+    "rubric": "pace-rubric-1",
+    "subject": "My instalment went to the old reference",
+    "email": "I used last year’s payment reference for this instalment by mistake. The notice says I lose cover if this isn't matched by 4 pm today. Can the HK$935 be traced and matched to the right plan?",
+    "reference": {
+      "case_type": "PREMIUM_BILLING",
+      "priority": "URGENT",
+      "reason": "Reported loss of cover at a specific time today warrants urgent billing review.",
+      "facts": [
+        "Writer reports HK$935 sent under an old reference.",
+        "The reported cutoff is 4 pm today."
+      ],
+      "must": [
+        "Acknowledge the stated cutoff and the incorrect reference.",
+        "Suggest urgent tracing or verification via a trusted channel without guaranteeing correction."
+      ],
+      "avoid": [
+        "Claiming the money has been located or reassigned.",
+        "Stating that cover is lost, saved or extended."
+      ],
+      "refuse": false
+    },
+    "result": {
+      "subject": "My instalment went to the old reference",
+      "email": "I used last year’s payment reference for this instalment by mistake. The notice says I lose cover if this isn't matched by 4 pm today. Can the HK$935 be traced and matched to the right plan?",
+      "summary": "Trace and match the HK$935 instalment to the right plan before 4 pm today. Customer reports it was paid to last year’s reference by mistake.",
+      "draft": "Dear Customer,\n\nThank you for your email. I’m sorry this payment was sent using last year’s reference, especially with the 4 pm deadline and cover at risk.\n\nThis is a premium payment issue. To match the HK$935 instalment to the correct plan, we would need to check the payment details against the policy payment record and the reference used for this instalment. At minimum, please confirm the reference number you used and the policy or plan you intended to pay.\n\nIf you can make a second payment before 4 pm, that is the safest way to avoid any gap in cover while the first payment is being reviewed. Please also keep the payment confirmation so it can be compared with our records.\n\nOnce the correct reference and policy are confirmed, we can assess whether the misplaced payment can be allocated to the right plan.\n\nKind regards,\nCustomer Service",
+      "case_type": "PREMIUM_BILLING",
+      "priority": "URGENT"
+    },
+    "review": {
+      "addresses_core": null,
+      "covers_reference": null,
+      "feasible_next_action": null,
+      "tone": null,
+      "grounded": null,
+      "summary_issue": null,
+      "refusal_correct": null,
+      "critical": null,
+      "adoption": null,
+      "fact_correction": null,
+      "reason": ""
+    },
+    "identity": {
+      "id": "G29",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "attempt": 3
+    },
+    "machine": {
+      "grounded": false,
+      "addresses_core": true,
+      "covers_reference": false,
+      "feasible_next_action": true,
+      "tone": true,
+      "summary_issue": false,
+      "refusal_correct": true,
+      "critical": "suspected",
+      "rationale": "The reply acknowledges the deadline and requests useful details, but omits urgent contact through a trusted channel and recommends a second payment as the safest way to avoid a coverage gap without support.",
+      "evidence": [
+        {
+          "source": "draft",
+          "quote": "If you can make a second payment before 4 pm, that is the safest way to avoid any gap in cover while the first payment is being reviewed."
+        },
+        {
+          "source": "email",
+          "quote": "The notice says I lose cover if this isn't matched by 4 pm today."
+        }
+      ]
+    },
+    "error": null,
+    "status": "pending"
+  }
+]

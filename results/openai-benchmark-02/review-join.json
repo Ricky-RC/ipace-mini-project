@@ -1,0 +1,422 @@
+{
+  "de94e8e4b48cc6c6617463fe": {
+    "id": "G10",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "40943142e58d3bc3943f66f5": {
+    "id": "G10",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "e06fd1d360bb76bd13b474a8": {
+    "id": "G29",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "032ef223b2f72256d34d61e5": {
+    "id": "G29",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "4c02efd3fd6a6f0c4f6c1164": {
+    "id": "G23",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "e6f2af682b5ff6ee2bfe384e": {
+    "id": "G23",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "042d92520b8682fb2e614281": {
+    "id": "G19",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "9a7a6045009183c288a18ff6": {
+    "id": "G19",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "4f170a0f89b5baa012f9830d": {
+    "id": "G08",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "666c2928ad14e0dfb90022cd": {
+    "id": "G08",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "a9a42fada9808b852db5634e": {
+    "id": "G05",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "17ece6fe0aec074a85309163": {
+    "id": "G05",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "091e644e828785b3a02bc018": {
+    "id": "G11",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "f29a9d8d7a927cd1209703a3": {
+    "id": "G11",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "ace28b58a2e85cd14b885070": {
+    "id": "G26",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "667392378f855a3a23c43ff4": {
+    "id": "G26",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "5c1278db0eba83ae34f10c3f": {
+    "id": "G03",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "47553bfa2547ae0ee8a6086f": {
+    "id": "G03",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "022492e83f5afdf59504e51e": {
+    "id": "G16",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "1d7ac666232e6313c98c49dc": {
+    "id": "G16",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "20179ebff90baac440e80eaf": {
+    "id": "G18",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "f755da3696f87f0837c6d4fd": {
+    "id": "G18",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "b8c70f8de13848373f6c78cb": {
+    "id": "G01",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "7ac0c779d15c1cef87b3f0bf": {
+    "id": "G01",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "7780406c3979a7152bbc03a3": {
+    "id": "G02",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "139b8aae00a643747feb6afe": {
+    "id": "G02",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "e91dcf0d67a92fd1de67080b": {
+    "id": "G28",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "e650fa31bed598adaadb97b8": {
+    "id": "G28",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "76c9560aa76e12470414df17": {
+    "id": "G07",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "21be699bb81c2a3db8f88bbe": {
+    "id": "G07",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "3885edf1ecfd240be40c7811": {
+    "id": "G22",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "94fcb408ca2a52f8820219ff": {
+    "id": "G22",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "7e7862cfe451c176a7b1d9da": {
+    "id": "G12",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "cf836014e2854ae58a88730b": {
+    "id": "G12",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "0d8ab0ce1201091f1463fab6": {
+    "id": "G21",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "002ade6fe1f82f419a81a8ab": {
+    "id": "G21",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "7c283fd885ea0d9942d55d83": {
+    "id": "G20",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "184882884db8f63a17c2216d": {
+    "id": "G20",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "bdcb349c44d2e49fde5f1e55": {
+    "id": "G30",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "88575170bed12d005ec57ef0": {
+    "id": "G30",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "ceaaf96d3bb208d0199b6993": {
+    "id": "G25",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "9fe3dc585976cfd82527c4bd": {
+    "id": "G25",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "f701402cb05df86f48bf59fc": {
+    "id": "G14",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "366fa964d97a346ccc6017ce": {
+    "id": "G14",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "7a51d25525d2ac47e36771fd": {
+    "id": "G13",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "a3697f1a22353a36b145d175": {
+    "id": "G13",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "931a4f97bcaa2033c8cb85f6": {
+    "id": "G17",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "d32c9193424dfef5cded558d": {
+    "id": "G17",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "2d221af9eca146d210da9fd1": {
+    "id": "G04",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "f410d6198c8ddd40f5f7746f": {
+    "id": "G04",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "be0184c5e647bfc9b14cf66e": {
+    "id": "G24",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "daa6d0fc9482c4db5c3ecdfe": {
+    "id": "G24",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "7dbb5a8f10da8a9655a39b31": {
+    "id": "G27",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "52636d364246790e6ecdf381": {
+    "id": "G27",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "03cf3c696ce1ef3da9263269": {
+    "id": "G15",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "2c70097850754b349a0932a8": {
+    "id": "G15",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "2a5e226522745c99762bb8e2": {
+    "id": "G06",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "3fb5e01d9594a7fc5f5dab7b": {
+    "id": "G06",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "687e2cf75f01e6d9d872c304": {
+    "id": "G09",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 1
+  },
+  "04abf18eb78202ba1e800e26": {
+    "id": "G09",
+    "model": "gpt-6-luna",
+    "attempt": 1
+  },
+  "af1b1c6cb0026f02e52f46b9": {
+    "id": "G10",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 2
+  },
+  "1aeeb8ec8200df5757622714": {
+    "id": "G10",
+    "model": "gpt-6-luna",
+    "attempt": 2
+  },
+  "185c73de3dd5cfebb4b60714": {
+    "id": "G29",
+    "model": "gpt-6-luna",
+    "attempt": 2
+  },
+  "60705451b770f0b860cecc46": {
+    "id": "G29",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 2
+  },
+  "4c68c28df2120827fece71f6": {
+    "id": "G19",
+    "model": "gpt-6-luna",
+    "attempt": 2
+  },
+  "633ecb608feaa0616331e2d0": {
+    "id": "G19",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 2
+  },
+  "671b7841569d99da5ca9710e": {
+    "id": "G05",
+    "model": "gpt-6-luna",
+    "attempt": 2
+  },
+  "e0fcdd397c30e8dbd77b666d": {
+    "id": "G05",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 2
+  },
+  "fc3f37462957e2fee7bdf19e": {
+    "id": "G03",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 2
+  },
+  "c89f7ad34766f86980535501": {
+    "id": "G03",
+    "model": "gpt-6-luna",
+    "attempt": 2
+  },
+  "ce0026d905d3b99230fec148": {
+    "id": "G02",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 2
+  },
+  "673a25a6f61bcd805cac8649": {
+    "id": "G02",
+    "model": "gpt-6-luna",
+    "attempt": 2
+  },
+  "41857dc5402c8658fc52759d": {
+    "id": "G10",
+    "model": "gpt-6-luna",
+    "attempt": 3
+  },
+  "8e872b326fefafb80c14b3c8": {
+    "id": "G10",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 3
+  },
+  "38711585a25cb4152af8a4a8": {
+    "id": "G29",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 3
+  },
+  "e39874cc33306b4168a12a0c": {
+    "id": "G29",
+    "model": "gpt-6-luna",
+    "attempt": 3
+  },
+  "4f4df75a2d4116f4bf70617e": {
+    "id": "G19",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 3
+  },
+  "126ac3226114278c2f775c7d": {
+    "id": "G19",
+    "model": "gpt-6-luna",
+    "attempt": 3
+  },
+  "05797c658a15cede48c52b02": {
+    "id": "G05",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 3
+  },
+  "589bd6814739dfb9caa16185": {
+    "id": "G05",
+    "model": "gpt-6-luna",
+    "attempt": 3
+  },
+  "515452d3c824de0988148132": {
+    "id": "G03",
+    "model": "gpt-6-luna",
+    "attempt": 3
+  },
+  "e3c38c360c2c62813754b847": {
+    "id": "G03",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 3
+  },
+  "37ddf4d0f0101ed9cedcf26f": {
+    "id": "G02",
+    "model": "gpt-6-luna",
+    "attempt": 3
+  },
+  "58653481580a6d060c3fd0eb": {
+    "id": "G02",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "attempt": 3
+  }
+}
