@@ -1,99 +1,18 @@
-"""Frozen input validation, scheduling and append-only call records."""
-import hashlib
+"""Benchmark orchestration and budget reservation."""
 import random
-from collections import Counter
 from pathlib import Path
 
-from engine import (Failure, TYPES, PRIORITIES, call, check_input, dumps, generate,
-                    generation_messages, is_number, loads, now, options)
-from judging import RUBRIC, assessment, judge_messages, pilots, pilot_result, sources
-
-SEED = 281615
-VERSION = "pace-benchmark-1"
-STOP = {"authentication", "authorization", "quota"}
-LIST_FIELDS = ("facts", "must", "avoid", "tags")
-TEXT_FIELDS = ("id", "sender", "subject", "email", "case_type", "priority", "reason", "group")
-
-
-def digest(blob):
-    return hashlib.sha256(blob).hexdigest()
-
-
-def read_json(path):
-    return loads(path.read_text(encoding="utf-8-sig"))
-
-
-def records(path):
-    if not path.exists():
-        return []
-    return [loads(line) for line in path.read_text(encoding="utf-8-sig").splitlines()]
-
-
-def write_json(path, value):
-    path.write_text(dumps(value, indent=2) + "\n", encoding="utf-8")
-
-
-def append(path, value):
-    with path.open("a", encoding="utf-8") as file:
-        file.write(dumps(value) + "\n")
-
-
-def dataset(blob, split):
-    rows = [loads(line) for line in blob.decode("utf-8-sig").splitlines()]
-    ids, groups = set(), {}
-    for row in rows:
-        if (type(row) is not dict or any(type(row.get(k)) is not str for k in TEXT_FIELDS)
-                or any(type(row.get(k)) is not bool for k in ("repeat", "audit", "refuse"))
-                or any(type(row.get(k)) is not list or any(type(item) is not str for item in row[k])
-                       for k in LIST_FIELDS)
-                or not row["id"].strip() or row["id"] in ids
-                or row["case_type"] not in TYPES or row["priority"] not in PRIORITIES):
-            raise Failure("invalid_" + split)
-        check_input(row["subject"], row["email"])
-        ids.add(row["id"])
-        if row["group"]:
-            groups.setdefault(row["group"], []).append((row["case_type"], row["priority"]))
-    target = 1 if split == "dev" else 5
-    if Counter(r["case_type"] for r in rows) != Counter(dict.fromkeys(TYPES, target)):
-        raise Failure("invalid_" + split + "_balance")
-    for name, labels in groups.items():
-        if name.startswith(("same-", "change-")):
-            if len(labels) != 2 or (labels[0] == labels[1]) != name.startswith("same-"):
-                raise Failure("invalid_variant_group")
-    if split == "golden":
-        priorities = Counter(r["priority"] for r in rows)
-        audits = Counter(r["case_type"] for r in rows if r["audit"])
-        if (priorities["URGENT"] != 6 or priorities["LOW"] != 6
-                or sum(r["repeat"] for r in rows) != 6 or audits != Counter(dict.fromkeys(TYPES, 1))):
-            raise Failure("invalid_golden_structure")
-    return rows
-
-
-def schedule(rows, cfg, stage):
-    ordered = list(rows)
-    random.Random(SEED).shuffle(ordered)
-    for attempt in range(1, 4 if stage == "first" else 2):
-        for index, case in enumerate(ordered):
-            if attempt > 1 and not case["repeat"]:
-                continue
-            models = cfg["candidates"][::(-1 if (index + attempt) % 2 == 0 else 1)]
-            for model in models:
-                yield case, model, attempt, "repeat" if attempt > 1 else stage
-
-
-def bound(cfg, model, messages, judge=False, allowance=0):
-    rate = cfg["rates"].get(model)
-    if rate is None:
-        raise Failure("unknown_budget_rates")
-    incoming = len(dumps(messages).encode("utf-8")) + 64 * len(messages) + allowance
-    outgoing = cfg["judge_tokens" if judge else "generation_tokens"]
-    return ((max(rate["input"], rate.get("cached") or 0) * incoming + rate["output"] * outgoing)
-            * cfg["currency_to_cny"] / 1e6)
+from pace_desk.agent.draft import generate, generation_messages
+from pace_desk.evaluation.cases import SEED, dataset, schedule
+from pace_desk.evaluation.judging import assessment, judge_messages, pilots, sources
+from pace_desk.evaluation.reporting import recompute
+from pace_desk.primitives import Failure, dumps, is_number
+from pace_desk.provider import STOP, bound, call, now, options
+from pace_desk.records import VERSION, append, digest, write_json
+from pace_desk.review import RUBRIC
 
 
 def run(args):
-    from reporting import recompute
-
     data_dir = Path(args.data_dir)
     blobs = {"dev": (data_dir / "dev.jsonl").read_bytes()}
     dev = dataset(blobs["dev"], "dev")
@@ -181,18 +100,3 @@ def run(args):
         summary = recompute(root)
         print(dumps({"run": str(root), "status": manifest["status"], "preflight": summary["preflight"]["status"]}))
     return 0 if manifest["status"] == "complete" else 1
-
-
-def pilot_summary(judgements):
-    logged = {(j["id"], j["variant"]): j for j in judgements if j["stage"] == "pilot"}
-    checks = {}
-    for case, _, _ in pilots():
-        name = case["id"]
-        good = logged.get((name, "good"), {})
-        bad = logged.get((name, "bad"), {})
-        checks[name] = {"passed": pilot_result(name, good.get("output"), bad.get("output")),
-                        "good": good or None, "bad": bad or None}
-    status = "passed" if all(c["passed"] for c in checks.values()) else (
-        "failed" if len(logged) == 8 else "pending")
-    return {"status": status, "checks": checks}
-

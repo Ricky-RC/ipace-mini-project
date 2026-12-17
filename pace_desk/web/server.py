@@ -1,4 +1,4 @@
-"""Loopback HTTP interface for the desk, recorded runs and human reviews."""
+"""Loopback service for Pace Review Desk."""
 import os
 import socket
 import stat
@@ -9,12 +9,15 @@ from tempfile import NamedTemporaryFile
 from threading import Lock
 from uuid import uuid4
 
-from benchmark import VERSION, read_json, records
-from engine import EXAMPLES, Failure, dumps, generate, loads, nonblank, options, validate
-from judging import RUBRIC
-from reporting import annotations, position, valid_review
+from pace_desk.agent.draft import EXAMPLES, generate
+from pace_desk.agent.schema import validate
+from pace_desk.primitives import Failure, dumps, loads, nonblank
+from pace_desk.provider import options
+from pace_desk.records import VERSION, read_json, records
+from pace_desk.review import RUBRIC, annotations, position, valid_review
 
-HERE = Path(__file__).resolve().parent
+
+STATIC_ROOT = Path(__file__).resolve().parent / "static"
 ASSETS = {"/": ("index.html", "text/html"), "/blind": ("index.html", "text/html"),
           "/desk.css": ("desk.css", "text/css"),
           "/desk.js": ("desk.js", "text/javascript")}
@@ -245,7 +248,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path in ASSETS:
                 filename, mime = ASSETS[self.path]
-                self.send_body(200, (HERE / filename).read_bytes(), mime)
+                self.send_body(200, (STATIC_ROOT / filename).read_bytes(), mime)
             elif self.path == "/api/examples":
                 config = self.server.cfg
                 self.reply(200, {"examples": EXAMPLES, "live_enabled": config is not None,
@@ -359,4 +362,3 @@ def serve(args):
         if server.run_dir is not None:
             print(f"Blind review at {url}/blind", flush=True)
         server.serve_forever()
-

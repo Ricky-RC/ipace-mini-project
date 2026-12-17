@@ -2,7 +2,13 @@
 
 **Pace Review Desk** turns an English enquiry into a single validated JSON object for a customer service reviewer. The reviewer can accept, edit and review again, or discard. Nothing sends email, reads policy records or performs a transaction.
 
-[Four-page report](report.html) · [Paired prompt comparison](results/prompt-comparison.md) · [Dataset](data/README.md) · [Benchmark](results/openai-benchmark-02/summary.md) · [Judge checks](data/judge-check.md) · [Usage](USAGE.md)
+[Four-page report](report.html) · [Paired prompt comparison](results/prompt-comparison.md) · [Dataset](data/README.md) · [Benchmark](results/openai-benchmark-02/summary.md) · [Judge checks](data/judge-check.md) · [Usage](docs/USAGE.md)
+
+## Reviewer reading paths
+
+- **Path A — performance evaluation.** Follow [benchmark orchestration](pace_desk/evaluation/benchmark.py), [judging](pace_desk/evaluation/judging.py) and [metrics](pace_desk/evaluation/metrics.py). See [data/](data/) and [results/](results/) for evidence.
+- **Path B — model selection.** See [metrics](pace_desk/evaluation/metrics.py) for fitness weights and trial gates, and the [original run summary](results/openai-benchmark-01/summary.md) and [second run summary](results/openai-benchmark-02/summary.md) for outcomes.
+- **Path C — technical report.** Open [report.html](report.html) from the project root.
 
 **Decision.** Neither model is ready for a service trial. GPT-6 Luna is my first choice for the next supervised test. Its revised drafts covered all required points in 25 of 30 cases, up from 17. Its p95 latency now exceeds my proposed eight-second limit. Both exceeded the eight-second p95 limit. Mini also missed the grounding and cost thresholds. The saved decision concerns a trial. No human ratings or adoption outcomes are claimed.
 
@@ -14,6 +20,16 @@ Use Python 3.12 and a modern browser. All dependencies are in the Python standar
 python -B pace.py serve --run-dir results/openai-benchmark-02
 ```
 
+### Reproduce a result without calling a model
+
+```sh
+python -B pace.py recompute --run-dir results/openai-benchmark-02
+```
+
+This revalidates the saved outputs and labels, recalculates metrics and rewrites derived files in the selected directory. The recorded requests and replies stay unchanged. The included report describes the recorded run at handoff. Changing human decisions locally changes the recomputed result.
+
+### Explore the recorded inbox
+
 Open [the local desk](http://127.0.0.1:8000/). Pick an enquiry and compare the original with the proposed summary and draft. Try **G05**. The customer sees “documents complete” and asks about HK$4,500. Check whether the draft separates the requested amount from any approved amount. Edit a sentence, save, then decide whether to accept it. The source model output stays unchanged. Stop the server with Ctrl+C.
 
 | Where to look | What it proves |
@@ -23,19 +39,11 @@ Open [the local desk](http://127.0.0.1:8000/). Pick an enquiry and compare the o
 | Evaluation | Side-by-side replies, evidence, gate status and sensitivity to the cost weight. |
 | Blind review | A separate assessment task. Saving writes reviewer decisions to the selected run. Use a copy if you want to experiment. |
 
-To generate a fresh draft on arbitrary synthetic text, follow [Live commands](USAGE.md#live-commands). A normal replay session makes no model calls.
-
-## Reproduce a result without calling a model
-
-```sh
-python -B pace.py recompute --run-dir results/openai-benchmark-02
-```
-
-This revalidates the saved outputs and labels, recalculates metrics and rewrites derived files in the selected directory. The recorded requests and replies stay unchanged. The included report describes the recorded run at handoff. Changing human decisions locally changes the recomputed result.
+To generate a fresh draft on arbitrary synthetic text, follow [Live commands](docs/USAGE.md#live-commands). A normal replay session makes no model calls.
 
 ### Compare the two prompts
 
-The [original run](results/openai-benchmark-01/summary.md) exposed long summaries and incomplete replies. The [second run](results/openai-benchmark-02/summary.md) used the revised instructions in [engine.py](engine.py). The datasets, model settings, scoring prompt, thresholds and fitness weights are unchanged. The paired check uses the same emails that informed the revision. It is evidence of regression behaviour only. A short summary does not by itself establish comprehension in five seconds.
+The [original run](results/openai-benchmark-01/summary.md) exposed long summaries and incomplete replies. The [second run](results/openai-benchmark-02/summary.md) used the revised instructions in [the shared generation prompt](pace_desk/agent/draft.py). The datasets, model settings, scoring prompt, thresholds and fitness weights are unchanged. The paired check uses the same emails that informed the revision. It is evidence of regression behaviour only. A short summary does not by itself establish comprehension in five seconds.
 
 ```sh
 python -B pace.py recompute --run-dir results/openai-benchmark-01
@@ -87,10 +95,21 @@ To run the separate paid test of the judge, use a new directory. Repeat with a s
 python -B judge_check.py --live --config openai.json --env-file .env --budget-cny 2 --run-dir runs/my-judge-check
 ```
 
-## Code map
+## Offline engineering tests
 
-- [engine.py](engine.py) holds the shared generation prompt, JSON validator and provider transport. [desk_server.py](desk_server.py) binds the reviewer UI to loopback.
-- [benchmark.py](benchmark.py) validates the dataset, alternates candidate order, estimates budget and records attempts. [judging.py](judging.py) defines the assessment and four development control pairs. [judge_check.py](judge_check.py) exercises the same rubric with held-out test drafts.
-- [reporting.py](reporting.py) calculates metrics, gates and comparisons. [pace.py](pace.py) exposes the commands.
+From the repository root with Python 3.12, run:
+
+```sh
+python -B -m unittest discover -s tests
+```
+
+The tests use synthetic inputs, with no datasets, run archives or credentials required.
+
+## Source guide
+
+- **Enquiry generation.** The [draft generator](pace_desk/agent/draft.py) holds the shared prompt and demo examples. The [schema](pace_desk/agent/schema.py) checks the six-field output, and the [provider](pace_desk/provider.py) handles options, HTTP, timing and cost.
+- **Benchmark and judge checks.** [Frozen cases](pace_desk/evaluation/cases.py) define benchmark inputs and call order. [Benchmark orchestration](pace_desk/evaluation/benchmark.py) reserves budget and records attempts. [Judging](pace_desk/evaluation/judging.py) defines machine assessment and development control pairs. The [independent judge check](pace_desk/evaluation/judge_check.py) applies the same rubric to held-out drafts. [Metrics](pace_desk/evaluation/metrics.py) calculate fitness and gates, and [reporting](pace_desk/evaluation/reporting.py) validates evidence, recomputes results and compares runs.
+- **Review Desk.** The [desk server](pace_desk/web/server.py) serves the [desk UI](pace_desk/web/static/index.html), including scripted demo, recorded history and live drafts. Its [review rules](pace_desk/review.py) are shared with reporting.
+- [Records](pace_desk/records.py) handles run persistence and hashing. [pace.py](pace.py) and [judge_check.py](judge_check.py) remain the CLI entry points.
 
 This is a single-user local exercise. The benchmark deliberately retains full synthetic text. Keep the server private, use a trusted local directory, and do not enter real customer data. Success here only supports considering an isolated human-reviewed trial.

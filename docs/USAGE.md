@@ -9,7 +9,7 @@ python pace.py serve
 python pace.py serve --run-dir results/openai-benchmark-02
 ```
 
-The default example above opens the revised run. To inspect the original instructions and drafts, substitute `results/openai-benchmark-01` for the run directory. The [prompt comparison](results/prompt-comparison.md) includes both.
+The default example above opens the revised run. To inspect the original instructions and drafts, substitute `results/openai-benchmark-01` for the run directory. The [prompt comparison](../results/prompt-comparison.md) includes both.
 
 Without a selected run, the desk opens in **Scripted demo**. With a recorded evaluation run selected, it opens in **Recorded history** with one row per frozen case and the first case selected. The initial draft is the first configured candidate’s first attempt when available. Use **Recorded attempt** to inspect other stored attempts.
 
@@ -55,4 +55,4 @@ python pace.py compare --baseline results/openai-benchmark-02 --run-dir runs/ope
 
 ## Separate judge check
 
-See the [fixed test design](data/judge-check.md) and [offline and live commands](README.md#check-the-judge-without-an-api-key). The raw evidence and derived summaries for the first and second pass are separate. Offline replay uses the saved inputs without a key. Preserve new test versions and past results separately. Once a failure has informed a change to the judge, use that test for regression checks and create fresh unseen examples before assessing generalisation.
+See the [fixed test design](../data/judge-check.md) and [offline and live commands](../README.md#check-the-judge-without-an-api-key). The raw evidence and derived summaries for the first and second pass are separate. Offline replay uses the saved inputs without a key. Preserve new test versions and past results separately. Once a failure has informed a change to the judge, use that test for regression checks and create fresh unseen examples before assessing generalisation.
